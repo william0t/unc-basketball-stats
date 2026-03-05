@@ -760,6 +760,41 @@ const GAME_DATA = [
     }
   },
 
+  /* =========================================================
+     2025-26  (verified from Sports Reference / ESPN / goheels.com)
+     Note: Duke swept UNC in 2024-25 (87-70 on Feb 1; 82-69 on Mar 8),
+     so that season has no qualifying entry.
+  ========================================================= */
+
+  {
+    id: 27,
+    season: "2025-26",
+    seasonYear: 2026,
+    decade: "2020s",
+    dukeGame: {
+      date: "Feb 7, 2026",
+      dateISO: "2026-02-07",
+      location: "Home",
+      venue: "Dean E. Smith Center, Chapel Hill, NC",
+      uncScore: 71,
+      dukeScore: 68,
+      margin: 3,
+      gameType: "Regular Season",
+      notes: "Seth Trimble hit a corner 3-pointer with 0.4 seconds left to win it. UNC trailed by 13 in the first half and outscored Duke 9-0 in the final 2:25. Caleb Wilson led UNC with 23 points."
+    },
+    nextGame: {
+      date: "Feb 10, 2026",
+      dateISO: "2026-02-10",
+      opponent: "Miami",
+      location: "Away",
+      uncScore: 66,
+      oppScore: 75,
+      result: "L",
+      margin: -9,
+      context: "Miami's first win over a ranked opponent in 2 years"
+    }
+  },
+
   {
     id: 26,
     season: "1981-82",
