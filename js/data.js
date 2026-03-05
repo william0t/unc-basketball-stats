@@ -19,6 +19,9 @@ const GAME_DATA = [
      2020s
   ========================================================= */
 
+  // 2022-23 NOTE: Duke swept UNC that season — Duke 63-57 (Feb 4, at Duke) and
+  // Duke 62-57 (Mar 4, at UNC) — so there is no qualifying entry for 2022-23.
+
   {
     id: 1,
     season: "2023-24",
@@ -27,58 +30,90 @@ const GAME_DATA = [
     dukeGame: {
       date: "Feb 3, 2024",
       dateISO: "2024-02-03",
-      location: "Away",
-      venue: "Cameron Indoor Stadium, Durham, NC",
-      uncScore: 74,
-      dukeScore: 66,
-      margin: 8,
+      location: "Home",
+      venue: "Dean E. Smith Center, Chapel Hill, NC",
+      uncScore: 93,
+      dukeScore: 84,
+      margin: 9,
       gameType: "Regular Season",
-      notes: "First road win at Cameron Indoor in years; RJ Davis led the way."
+      notes: "Harrison Ingram: 21 pts, 12 reb, 4 stl. Armando Bacot controlled the paint. UNC led by double digits most of the second half."
     },
     nextGame: {
-      date: "Feb 7, 2024",
-      dateISO: "2024-02-07",
-      opponent: "Pittsburgh",
+      date: "Feb 6, 2024",
+      dateISO: "2024-02-06",
+      opponent: "Clemson",
       location: "Home",
-      uncScore: 85,
-      oppScore: 62,
-      result: "W",
-      margin: 23,
-      context: ""
+      uncScore: 76,
+      oppScore: 80,
+      result: "L",
+      margin: -4,
+      context: "Clemson's only 2nd win ever in Chapel Hill"
     }
   },
 
   {
     id: 2,
-    season: "2022-23",
-    seasonYear: 2023,
+    season: "2023-24",
+    seasonYear: 2024,
     decade: "2020s",
     dukeGame: {
-      date: "Mar 4, 2023",
-      dateISO: "2023-03-04",
-      location: "Home",
-      venue: "Dean E. Smith Center, Chapel Hill, NC",
-      uncScore: 87,
-      dukeScore: 67,
-      margin: 20,
+      date: "Mar 9, 2024",
+      dateISO: "2024-03-09",
+      location: "Away",
+      venue: "Cameron Indoor Stadium, Durham, NC",
+      uncScore: 84,
+      dukeScore: 79,
+      margin: 5,
       gameType: "Regular Season",
-      notes: "Dominant 20-point win to close out the regular season at home."
+      notes: "Cormac Ryan career-high 31 pts (8-of-12 FG, 6-of-8 from 3). UNC clinched the outright ACC regular-season title. Led for just 16 seconds combined across both Duke games all season."
     },
     nextGame: {
-      date: "Mar 9, 2023",
-      dateISO: "2023-03-09",
-      opponent: "Miami",
+      date: "Mar 14, 2024",
+      dateISO: "2024-03-14",
+      opponent: "Florida State",
       location: "Neutral",
-      uncScore: 78,
-      oppScore: 79,
-      result: "L",
-      margin: -1,
-      context: "ACC Tournament Quarterfinals"
+      uncScore: 92,
+      oppScore: 67,
+      result: "W",
+      margin: 25,
+      context: "ACC Tournament Quarterfinals, Washington D.C."
+    }
+  },
+
+  // 2021-22 NOTE: Duke won game 1 of the regular season (87-67 at UNC on Feb 5, 2022).
+  // UNC won the other two meetings below.
+
+  {
+    id: 3,
+    season: "2021-22",
+    seasonYear: 2022,
+    decade: "2020s",
+    dukeGame: {
+      date: "Mar 5, 2022",
+      dateISO: "2022-03-05",
+      location: "Away",
+      venue: "Cameron Indoor Stadium, Durham, NC",
+      uncScore: 94,
+      dukeScore: 81,
+      margin: 13,
+      gameType: "Regular Season",
+      notes: "Coach K's final home game ever. UNC trailed by 7 in the 2nd half then outscored Duke 38-20 over the final 10:30. Carolina's 94 points was the most scored at Cameron all season."
+    },
+    nextGame: {
+      date: "Mar 10, 2022",
+      dateISO: "2022-03-10",
+      opponent: "Virginia",
+      location: "Neutral",
+      uncScore: 63,
+      oppScore: 43,
+      result: "W",
+      margin: 20,
+      context: "ACC Tournament Quarterfinals, Greensboro, NC"
     }
   },
 
   {
-    id: 3,
+    id: 4,
     season: "2021-22",
     seasonYear: 2022,
     decade: "2020s",
@@ -107,7 +142,7 @@ const GAME_DATA = [
   },
 
   {
-    id: 4,
+    id: 5,
     season: "2019-20",
     seasonYear: 2020,
     decade: "2020s",
